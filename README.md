@@ -6,7 +6,6 @@
 [![Conference](https://img.shields.io/badge/Conference-LREC%202026-blue)](https://lrec2026.info/)
 [![Paper](https://img.shields.io/badge/Paper-PDF-red)](LINK_TO_PDF)
 [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-yellow)](LINK_TO_DATASET)
-[![License](https://img.shields.io/badge/License-CC%20BY%204.0-green)](https://creativecommons.org/licenses/by/4.0/)
 
 </div>
 
