@@ -4,7 +4,7 @@
 ## Towards Evaluating How LLMs Reason About Alternatives
 
 [![Conference](https://img.shields.io/badge/Conference-LREC%202026-blue)](https://lrec2026.info/)
-[![Paper](https://img.shields.io/badge/Paper-PDF-red)](LINK_TO_PDF)
+[![Paper]([https://img.shields.io/badge/Paper-PDF-red](https://lrec.elra.info/lrec2026-main-424))](LINK_TO_PDF)
 [![Dataset](https://img.shields.io/badge/Dataset-HuggingFace-yellow)](LINK_TO_DATASET)
 
 </div>
